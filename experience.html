@@ -1,0 +1,272 @@
+<html>
+
+<head>
+    <title>Experience | Syuhada</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>A Glimpse Into My Journey.</h1>
+    <h2>Build on knowledge. Shaped by experience.</h2>
+<button id="themeToggle" class="theme-toggle">
+    🌙 Dark Mode
+</button>
+</header>
+
+<nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="about me.html">About Me</a>
+    <a href="education.html">Education</a>
+    <a href="experience.html" class="active">Experience</a>
+    <a href="skills.html">Skills</a>
+    <a href="achievements.html">Achievements</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<main class="experience">
+
+    <section class="contact-heading">
+
+        <p class="contact-small-title">LIFE BEYOND THE CLASSROOM</p>
+
+        <h1>Beyond the Classroom</h1>
+
+        <p>
+            Every experience has its own story to tell.
+            Some taught me patience, some pushed me out of my comfort zone,
+            and others showed me what I'm capable of.
+            Each one has become a little part of who I am today. ♡
+        </p>
+
+    </section>
+
+    <section class="experience-card">
+
+        <h2>01. Work Experience</h2>
+
+        <h3>Store Crew</h3>
+
+        <p><b>Work:</b> 7-Eleven Pulai Flora</p>
+        <p><b>Year:</b>August-September 2025</p>
+
+        <img src="img/7e.jpg"
+             alt="Work Experience">
+
+        <div class="experience-info">
+
+            <div class="job-scope">
+
+                <h3>Job Scope</h3>
+
+                <ul>
+                    <li>Assisted customers with purchases, enquiries and daily store services.</li>
+                    <li>Managed cashier operations, payment transactions and cash handling.</li>
+                    <li>Restocked merchandise, arranged product displays and maintained store cleanliness.</li>
+                </ul>
+
+            </div>
+
+            <div class="learning-outcome">
+
+                <h3>Learning Outcome</h3>
+
+                <ul>
+                    <li>Improved communication and customer service skills through daily customer interactions.</li>
+                    <li>Developed accuracy and responsibility in handling cash and payment transactions.</li>
+                    <li>1. Strengthened time management and multitasking skills in a fast-paced working environment.</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="experience-card">
+
+        <h2>02. Internship Experience</h2>
+
+        <h3>Service Unit A</h3>
+
+        <p><b>Company:</b>Jabatan Pendidikan Negeri Johor</p>
+        <p><b>Duration:</b>July-September 2026</p>
+
+        <img src="img/intern.jpg"
+             alt="Internship Experience">
+
+        <div class="experience-info">
+
+            <div class="job-scope">
+
+                <h3>Job Scope</h3>
+
+                <ul>
+                    <li>Assisted with filing, sorting and organising staff records and administrative documents.</li>
+                    <li>Supported data management and documentation tasks involving staff and teacher information.</li>
+                    <li>Assisted in daily operations, document preparation and administrative tasks under the Human Resource Sector.</li>
+                </ul>
+
+            </div>
+
+            <div class="learning-outcome">
+
+                <h3>Learning Outcome</h3>
+
+                <ul>
+                    <li>Gained practical experience in records management and government administrative procedures.</li>
+                    <li>Improved skills in handling confidential documents and organising information systematically.</li>
+                    <li>Developed better understanding of human resource management and public sector operations.</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="experience-card">
+
+        <h2>03. University Club Involvement</h2>
+
+        <h3>Information Management Society</h3>
+
+        <p><b>University:</b> Universiti Teknologi MARA</p>
+        <p><b>Position:</b> Exco Academics, Exco Protocol and Vice Treasurer</p>
+        <p><b>Year:</b> 2024-2026</p>
+
+        <img src="img/ims club.jpg"
+             alt="University Club Activities">
+
+        <div class="experience-info">
+
+            <div class="job-scope">
+
+                <h3>Job Scope</h3>
+
+                <ul>
+                    <li>Participated in university club activities, programmes and student engagement initiatives.</li>
+                    <li>Assisted in coordinating activities and supporting programme arrangements.</li>
+                    <li>Collaborated with club members to ensure the smooth execution of university events.</li>
+                </ul>
+
+            </div>
+
+            <div class="learning-outcome">
+
+                <h3>Learning Outcome</h3>
+
+                <ul>
+                    <li>Enhanced teamwork and interpersonal communication skills through group activities.</li>
+                    <li>Developed leadership, problem-solving and organisational skills.</li>
+                    <li>1. Gained experience in event coordination and working collaboratively with others.</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="experience-lessons">
+
+        <h2>What I Have Learned</h2>
+
+        <p>
+            Every experience has helped me become
+            more responsible, independent and confident.
+            I believe that these experiences will continue
+            to guide me in my future journey.
+        </p>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 | Personal Website by Nurain Syuhada</p>
+</footer>
+
+<div class="live-datetime">
+    <p id="live-date"></p>
+    <span id="live-clock"></span>
+</div>
+<script>
+function updateDateTime() {
+
+    const now = new Date();
+
+    const date = now.toLocaleDateString("en-MY", {
+        timeZone: "Asia/Kuala_Lumpur",
+        weekday: "short",
+        day: "2-digit",
+        month: "short",
+        year: "numeric"
+    });
+
+    const time = now.toLocaleTimeString("en-MY", {
+        timeZone: "Asia/Kuala_Lumpur",
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+        hour12: true
+    });
+
+    document.getElementById("live-date").textContent =
+        date.toUpperCase();
+
+    document.getElementById("live-clock").textContent = time;
+}
+
+updateDateTime();
+setInterval(updateDateTime, 1000);
+</script>
+<!-- BACK TO TOP BUTTON -->
+
+<button id="backToTop" title="Back to Top">
+    &#8593;
+</button>
+<script>
+const topButton = document.getElementById("backToTop");
+
+window.onscroll = function() {
+    if (document.documentElement.scrollTop > 200) {
+        topButton.style.display = "block";
+    } else {
+        topButton.style.display = "none";
+    }
+};
+
+topButton.onclick = function() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+};
+</script>
+<script>
+const themeButton = document.getElementById("themeToggle");
+
+if (localStorage.getItem("websiteTheme") === "dark") {
+    document.body.classList.add("dark-mode");
+    themeButton.textContent = "☀️ Light Mode";
+}
+
+themeButton.onclick = function() {
+
+    document.body.classList.toggle("dark-mode");
+
+    if (document.body.classList.contains("dark-mode")) {
+        themeButton.textContent = "☀️ Light Mode";
+        localStorage.setItem("websiteTheme", "dark");
+    } else {
+        themeButton.textContent = "🌙 Dark Mode";
+        localStorage.setItem("websiteTheme", "light");
+    }
+
+};
+</script>
+</body>
+</html>
